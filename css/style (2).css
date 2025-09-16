@@ -1,0 +1,44 @@
+body {
+  background-color: #000;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  padding: 1rem 2rem;
+}
+
+.content {
+  flex: 1;
+  max-width: 900px;
+  margin: 80px 40px;   /* push from left, not centered */
+  padding: 0 20px;
+  text-align: left;    /* ensure left alignment */
+}
+
+.content h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: left;    /* heading left */
+}
+
+.content p {
+  font-size: 1rem;
+  color: #ccc;
+  margin-bottom: 20px;
+  line-height: 1.6;
+  text-align: left;    /* paragraphs left */
+}
+
+footer {
+  padding: 15px;
+  font-size: 0.9rem;
+  color: #aaa;
+  text-align: left;    /* footer left aligned */
+  background-color: #000;
+  margin-left: 40px;   /* line up with content */
+}
